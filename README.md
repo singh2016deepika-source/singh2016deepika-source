@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Deepika Singh 👋
 
-<!--
-**singh2016deepika-source/singh2016deepika-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 M.Tech Computer Science and Engineering Student
 
-Here are some ideas to get you started:
+### About Me
+- Interested in Data Analytics, Data Science, and Artificial Intelligence & Machine Learning.
+- Currently learning and improving my skills in Python and Machine Learning.
+- Exploring data analysis, data visualization, and practical applications of AI/ML.
+- Always eager to learn new technologies and improve my problem-solving skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+- **Programming:** Python (Basics)
+- **Data Analysis:** Pandas, NumPy (Learning)
+- **Data Visualization:** Power BI (Basic)
+- **Machine Learning:** Scikit-learn (Learning)
+- **Tools:** Git, GitHub, VS Code
+
+### Areas of Interest
+- Data Analytics
+- Data Science
+- Artificial Intelligence
+- Machine Learning
+
+### Currently Learning
+- Python for Data Analysis
+- Machine Learning Fundamentals
+- Git and GitHub
