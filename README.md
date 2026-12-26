@@ -10,7 +10,7 @@
 
 ### Technical Skills
 - **Programming:** Python (Basics)
-- **Data Analysis:** Pandas, NumPy (Learning)
+- **Data Analysis:** Pandas, NumPy (Basic Exposure)
 - **Data Visualization:** Power BI (Basic)
 - **Machine Learning:** Scikit-learn (Learning)
 - **Tools:** Git, GitHub, VS Code
