@@ -25,3 +25,7 @@
 - Python for Data Analysis
 - Machine Learning Fundamentals
 - Git and GitHub
+
+### My Projects
+- [Student Performance Analysis Using Python](https://github.com/singh2016deepika-source/student-performance-analysis)
+  - Exploratory Data Analysis using Python, Pandas, NumPy, Matplotlib and Seaborn.
